@@ -2,7 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
-trojan://nCKwZIFgBH@gary04.1688848.xyz:37233?sni=www.bing.com&allowInsecure=1#hamedp71%3A%3A%E2%9D%93
-trojan://nCKwZIFgBH@gary04.1688848.xyz:38663?allowInsecure=1&fp=chrome&sni=www.bing.com#hamedp71%3A%3A%E2%9D%93
-trojan://nCKwZIFgBH@gary04.1688848.xyz:22508?allowInsecure=1&fp=chrome&sni=www.bing.com#hamedp71%3A%3A%E2%9D%93
-trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=grpc&serviceName=Telegram=@AmyraxVPN&mode=gun#hamedp71%3A%3A%E2%9D%93
+trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=grpc&serviceName=Telegram=@AmyraxVPN&mode=gun#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
