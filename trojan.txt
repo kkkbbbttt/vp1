@@ -2,4 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
+trojan://40a8a71b-91d3-4b63-9907-5e12ad2259c1@sclass-01.catcat321.com:20103?allowInsecure=1&sni=hk.catxstar.com#hamedp71%3A%3A%E2%9D%93
 trojan://+vuY9gGdZ/h7Yk4Q@xinbulongdong.com:443?security=tls&sni=xinbulongdong.com&insecure=1#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5
