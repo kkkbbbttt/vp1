@@ -2,9 +2,10 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
-vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@2.56.120.58:443?security=reality&encryption=none&pbk=6eTNHX_npN0Aque_9DzrUuEAG9l3BPwYYWHCYj4v-2U&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=fa25a553#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@83.143.112.79:443?security=reality&encryption=none&pbk=IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lesson10.schoolpizorbz.xyz&sid=c9899c71959d69e4#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@31.76.21.252:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=lesson5.schoolpizorbz.xyz&fp=chrome&pbk=hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik&sid=190004e1840538bf#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://17ead557-8407-42ae-b9a1-f11a869f99c6@89.167.2.185:993?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ifi1.modemjibi.com.#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&encryption=none&sni=ifi1.modemjibi.com.&alpn=http%2f1.1&fp=chrome&type=ws&path=%2f#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@201.58.176.19:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=lesson9.schoolpizorbz.xyz&fp=chrome&pbk=LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8&sid=06df4d3e93672c24#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://e307f400-d65e-4afd-bfe2-9a54deca5678@2.27.122.255:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=sun9-37.userapi.com&fp=chrome&pbk=Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg&sid=d52d3ecf49447c2a#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://848951d4-c5a5-484c-897d-d777929bcdc2@31.76.240.210:443?security=reality&encryption=none&pbk=aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=54325343#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
