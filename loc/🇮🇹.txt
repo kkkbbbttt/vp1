@@ -5,3 +5,4 @@
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@thumbs.plumstatic.com:443?path=/ws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=thumbs.plumstatic.com#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B9
 vless://06184d34-c8c0-403b-9df7-f5cbd865650f@57.131.38.163:2053?security=reality&encryption=none&pbk=r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=26add55edd7d1e11#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B9
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@185.164.175.81:19999#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B9
