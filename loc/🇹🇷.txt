@@ -2,5 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?mode=stream-one&path=/lv&security=tls&alpn=h2&encryption=none&extra={"xmux":{"hMaxReusableSecs":"1140-1260","maxConnections":3}}&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
 vless://4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18@78.135.73.190:443?security=tls&sni=direct-turkey.gamecenter-apple.info&alpn=http/1.1&fp=chrome&type=ws&host=direct-turkey.gamecenter-apple.info&path=/2PDrNF7CCXQrRUSXflJ1Mw3l#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
