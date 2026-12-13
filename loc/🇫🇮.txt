@@ -2,7 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
-vless://cb04595a-ca2d-4414-a137-70c8d001c87a@fi3.yndx-game.com:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=fi3.yndx-game.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=%2F%3FTelegram%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.204.164:25353?flow=xtls-rprx-vision&security=reality&sni=storage-finland.peregrine-sub.net&fp=chrome&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&packetEncoding=xudp#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?flow=xtls-rprx-vision&security=reality&sni=fi.nepulsed.org&fp=chrome&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&sid=2d68a3ea032368b8#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
