@@ -2,11 +2,9 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
-hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B1
+hy2://t2lvBYjIC4MotWkAiOwURbQKd25rtE3O@hhhhh.apruxdomain.lol:443/?insecure=1&sni=hhhhh.apruxdomain.lol&obfs=salamander&obfs-password=qtcRpbf5MPDoZwa2cjpDv5c3#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
+hy2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=1&sni=app.streamru30.net#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat#hamedp71%3A%3A%E2%9D%93
 hysteria2://t2lvBYjIC4MotWkAiOwURbQKd25rtE3O@hhhhh.apruxdomain.lol:443/?obfs=salamander&obfs-password=qtcRpbf5MPDoZwa2cjpDv5c3&sni=hhhhh.apruxdomain.lol#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443/?insecure=1&sni=www.godotengine.org#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B1
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&insecure=0#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B1
-hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443?insecure=1&sni=hysteria2.local#hamedp71%3A%3A%E2%9D%93
-hysteria2://vPNJEY@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&insecure=1#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1&security=tls#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B1
