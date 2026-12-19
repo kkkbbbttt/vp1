@@ -3,14 +3,13 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
 hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?sni=www.bing.com&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat%2cnl&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B1
-hysteria2://vpNJEY@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#hamedp71%3A%3A%E2%9D%93
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat%2cnl&path=%2f&allow_insecure=1#hamedp71%3A%3A%E2%9D%93
 hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.215.138:443?sni=vpn-sg-001.fastervpn.world&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
 hy2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?sni=zaobasg.890718.xyz&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
-hy2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?sni=off&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%B7
 hy2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B1
-hy2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?sni=www.bing.com%252csg&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B1
+hy2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?sni=off&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hy2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?sni=www.bing.com%252csg&path=%2f&allow_insecure=1#hamedp71%3A%3A%E2%9D%93
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat&path=%2f&allow_insecure=1#hamedp71%3A%3A%E2%9D%93
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?sni=https%25253a%25252f%25252ft.me%25252fclashv8&path=%2f&allow_insecure=1#hamedp71%3A%3A%E2%9D%93
 hy2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
 hy2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?sni=140.238.213.114&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%AD
@@ -29,8 +28,8 @@ hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-hk-004.fastervpn.world:443?sni=vpn-hk-004.fas
 hy2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443?sni=www.bing.com&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
 hy2://1beb216e3f60aea9555dae60d219a5ca@152-69-231-175.liao.kdns.fr:50160?sni=127.0.0.1&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%B7
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?sni=https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525c3%252525b0%252525c2%2525259f%252525c2%25252587%252525c2%252525a8%252525c3%252525b0%252525c2%2525259f%252525c2%25252587%252525c2%252525b3&path=%2f&allow_insecure=1#hamedp71%3A%3A%E2%9D%93
-hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi&path=%2f&allow_insecure=1#hamedp71%3A%3A%E2%9D%93
 hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi&path=%2f&allow_insecure=1#hamedp71%3A%3A%E2%9D%93
+hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi&path=%2f&allow_insecure=1#hamedp71%3A%3A%E2%9D%93
 hy2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435?sni=zaobasg.890718.xyz%252csg&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
 hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?sni=127.0.0.1%23%25f0%259f%2593%25b212%40oneclickvpnkeysss%3a%2f%2fywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0%4079.127.184.75%3a19999&path=%2f&allow_insecure=1#hamedp71%3A%3A%E2%9D%93
 hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi&path=%2f&allow_insecure=1#hamedp71%3A%3A%E2%9D%93

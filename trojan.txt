@@ -7,9 +7,8 @@ trojan://sshs8_6481354771@86.38.247.109:2087?sni=ul-singapore1.09vpn.com&type=tc
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls&path=%2f#hamedp71%3A%3A%E2%9D%93
 trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#hamedp71%3A%3A%E2%9D%93
 trojan://6327b57c-699b-408f-ae67-e5bcca6a29d2@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#hamedp71%3A%3A%E2%9D%93
-trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%BA
+trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#hamedp71%3A%3A%E2%9D%93
 trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&type=tcp#hamedp71%3A%3A%E2%9D%93
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?security=tls#hamedp71%3A%3A%F0%9F%87%B2%F0%9F%87%BE
-trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#hamedp71%3A%3A%E2%9D%93
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#hamedp71%3A%3A%E2%9D%93
