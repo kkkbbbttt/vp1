@@ -3,4 +3,3 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
 vless://7b7eb5c3-dc0c-4017-ac34-1aabea0cbe30@714b03401f10.salzivo.ir:443?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=8s16vF0bPYQ4ckXbr0OlKCxFFCORbim7vhWgq2sSmWg&sid=043f64fd27f38c59&spx=/ddd4367b0e96617#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://7c755b59-d9c8-4045-93d3-2f9e0ae7560b@star-tunn4.nuzqav.ir:2012?security=reality&encryption=none&pbk=2ZDcHYGfa4K8_EcUWbAJHAPp7KjMUKjAMkCKSuJaxGE&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=2d530eb0927d527d#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
