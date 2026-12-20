@@ -6,5 +6,4 @@ ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206Ym0wT010ZFk4di9TT1l6QXF4dWtycGRWRUxZNUh5dUd
 vless://601cb3b6-a056-40cb-a8fe-90832111fca2@187.54.52.254:15670?flow=xtls-rprx-vision&fp=firefox&pbk=V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q&security=reality&sid=d405e0cb146f67f2&sni=www.lovelive-anime.jp&type=tcp#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 vmess://eyJhZGQiOiJkb2ctaGsua3VubHVuMDFkbnMuY29tIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoiIiwiaWQiOiI5NDY0Y2E0MC1kZDc1LTM3NDItYTYyOC1kOTMxYTlmNDEzYjIiLCJuYW1lIjoiSEsg8J+HrfCfh7AgfCBAUmF5ZGlrYWx4IHwgQTRERTUxIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoyMTAxOSwicHMiOiJoYW1lZHA3MTo68J+HrfCfh7AiLCJzY3kiOiJhdXRvIiwic25pIjpudWxsLCJ0bHMiOiJub25lIiwidHlwZSI6bnVsbCwidiI6bnVsbH0
 vless://d482e657-ef11-45d1-8fc9-1533a26ae35a@156.226.168.118:56045?fp=chrome&security=tls&type=tcp#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?sni=peaceful-lamprey.otter826.click&type=tcp#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3b0hzTkQ4Z1Jub25va3lydzlHME5qZk92bWQ1SVdwc0VaWldLZkhZMmpN@38.207.142.92:3443#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
