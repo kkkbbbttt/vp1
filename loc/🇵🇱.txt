@@ -2,6 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
-vless://de84ebc1-b565-4036-8bdd-5e6e3612a516@144.31.5.74:443?security=reality&encryption=none&pbk=bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gmb2.khinikadze.com#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
 trojan://9a08e96f-d240-4464-aa11-9303fe9af3bf@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
 vless://2c6a3a26-6971-4011-8f09-3caa3338d775@app-sh-1.worlds-aii-agents.com:443?encryption=none&type=tcp&flow=xtls-rprx-vision&security=reality&sni=assets-sh-1.worlds-aii-agents.com&fp=chrome&pbk=dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8&sid=546e8403f5ba85cc&allowInsecure=1#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.18:19999#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
