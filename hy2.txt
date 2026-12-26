@@ -9,7 +9,7 @@ hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0&
 hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?insecure=1&sni=bing.com#hamedp71%3A%3A%E2%9D%93
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?security=tls&insecure=0&sni=ma2.freeguard.org#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
 hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=bing.com#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5
-hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
+hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#hamedp71%3A%3A%E2%9D%93
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=t.me#hamedp71%3A%3A%E2%9D%93
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443?insecure=1&sni=vpn-hk-004.fastervpn.world#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=css.rbxcdn.com#hamedp71%3A%3A%E2%9D%93

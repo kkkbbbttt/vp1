@@ -4,5 +4,3 @@
 
 vmess://eyJ2IjoiMiIsInBzIjoiaGFtZWRwNzE6OvCfh7Dwn4e/IiwiYWRkIjoiODkuNDQuMTkzLjUyIiwicG9ydCI6IjQ0MyIsImlkIjoiMzQ0MTcyMTAtZmRkNy00MTY4LWY5OWYtOWI2OGU4ODc0YTdkIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ6aG9uZ3lhLmdsbnlobGdjLmNvbSIsInBhdGgiOiIvNzc4OC9zZWNyZXQifQ
 vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&sid=86b80f1e713a33ad&sni=kz.pink-service.ru#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=kz1.yndx-game.com&fp=chrome#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
