@@ -2,12 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.79.49.116:8882#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%A6
 vless://da0c11c7-d837-4727-a018-ee7ae38be7bd@185.206.170.102:443?security=reality&flow=xtls-rprx-vision&pbk=dKE4kAMr8YkxL_kSwgzLKu0QGU8C8iPrfgb09zRhfg8&sid=bf073f62c1c2f9d3&fp=chrome&packet-encoding=xudp&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=/#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%A6
-vmess://eyJ2IjoiMiIsInBzIjoiaGFtZWRwNzE6OvCfh6jwn4emIiwiYWRkIjoiMTc4LjkzLjIxMi41MSIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIn0
-vless://ca52e2b6-fb9f-4dac-b6dc-49da9923f251@209.200.246.148:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=f98843107912e782&pbk=uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%A6
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQbUNxSzk4V3FoU0M=@134.195.198.163:443#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%A6
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.111.114.86:19999#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%A6
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.52:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%A6
-vless://01a020fd-22a3-4684-9022-3df41b6b17ef@3.96.230.43:443?path=/Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws93-89e0.ir-learn.com#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%A6
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.16.9:19999#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%A6

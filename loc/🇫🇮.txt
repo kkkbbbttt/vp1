@@ -3,8 +3,5 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
 vless://eb61cd28-3131-412d-9948-68c79f178815@177.3.214.49:443?flow=xtls-rprx-vision&security=reality&sni=idjb.pashalloh.org&fp=chrome&pbk=2LwLDscq3fVaACeFETnFOhK7sg8vt0LMOVWy17mw6VY&sid=da4d87fa#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@45.131.41.209:443?security=reality&encryption=none&pbk=0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=park-notes.online&sid=468c24cd9125cb78#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@5da348t.fi21.h1clayd.shop:443?security=reality&sni=5da348t.fi21.h1clayd.shop&fp=chrome&pbk=YTIQithMLctGvyJ_jWKFwogPPLql_i0Sp9eD5-wlRnA&sid=25df9556b53873fd&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://fc27b8cf-e2d4-4e72-a6bb-b87c73476257@65.109.219.49:443?security=reality&type=tcp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=e0a9a29791b649a4&pbk=5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4&encryption=none#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@107.149.35.9:19999#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://c5499b59-f1f5-4245-83b7-dcc057ca4971@66.151.34.234:443?security=reality&encryption=none&pbk=4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY&headerType=none&fp=chrome&type=tcp&sni=5post-gate.x5.ru&sid=92#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
