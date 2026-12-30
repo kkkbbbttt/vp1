@@ -2,6 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
-vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=android#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://841c058b-4667-43ca-9b61-d6d8cb98b8f4@201.34.151.247:455?security=tls&sni=s1.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=qq#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@107.149.35.9:19999#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@5da348t.fi21.h1clayd.shop:443?security=reality&sni=5da348t.fi21.h1clayd.shop&fp=firefox&pbk=YTIQithMLctGvyJ_jWKFwogPPLql_i0Sp9eD5-wlRnA&sid=25df9556b53873fd&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE

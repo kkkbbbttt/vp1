@@ -2,4 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
-vless://62042f4d-edda-48f7-9988-6e4e99c2ee2b@91.108.249.147:8080?security=reality&encryption=none&pbk=rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=igra.njservice.ru&sid=4cc13b9ea2272f0e#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.4.84:19999#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
