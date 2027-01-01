@@ -2,4 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1787212999
 
-vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?path=/yay&security=&encryption=none&host=d37bawnvqx75hf.cloudfront.net&type=ws#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%AD
+vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@v5p.sabermusic.ir:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B7
